@@ -2,6 +2,7 @@
 layout: default
 title: Três por Dez
 ---
+<h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">{{ site.title }} — {{ site.tagline }}</h1>
 <section class="post-list">
   {% for post in site.posts %}
   <article class="post-card{% unless post.image %} without-image{% endunless %}{% if forloop.index > 10 %} is-hidden{% endif %}"{% if forloop.index > 10 %} hidden{% endif %}>

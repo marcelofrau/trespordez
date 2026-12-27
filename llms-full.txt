@@ -1,0 +1,28 @@
+---
+layout: null
+permalink: /llms-full.txt
+sitemap: false
+---
+# {{ site.title }} — Full Archive
+
+> {{ site.description }} {{ site.tagline }}
+
+- Site: {{ '/' | absolute_url }}
+- Author: Marcelo Frau (https://marcelofrau.com/)
+- Language: {{ site.lang }}
+- Summary Index: {{ '/llms.txt' | absolute_url }}
+- RSS/Atom Feed: {{ '/feed.xml' | absolute_url }}
+
+{% for post in site.posts %}
+---
+
+## {{ post.title }}
+
+- URL: {{ post.url | absolute_url }}
+- Date: {{ post.date | date: "%Y-%m-%d" }}
+{% if post.categories.size > 0 %}- Categories: {{ post.categories | join: ", " }}
+{% endif %}{% if post.tags.size > 0 %}- Tags: {{ post.tags | join: ", " }}
+{% endif %}{% if post.description %}- Summary: {{ post.description | strip_html | normalize_whitespace }}
+{% endif %}
+{{ post.content | strip_html | normalize_whitespace }}
+{% endfor %}

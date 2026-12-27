@@ -1,4 +1,14 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
-Sitemap: https://trespordez.pages.dev/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+
+# LLM-friendly documentation
+# {{ '/llms.txt' | absolute_url }}
+# {{ '/llms-full.txt' | absolute_url }}
